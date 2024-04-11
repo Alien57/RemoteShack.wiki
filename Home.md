@@ -1,2 +1,3 @@
-Welcome to the RemoteShack wiki!
-[3 Blockschaltbild HB9F mit FLEX für Lokal- und Remotebetrieb.pdf](https://github.com/Alien57/RemoteShack/files/14943597/3.Blockschaltbild.HB9F.mit.FLEX.fur.Lokal-.und.Remotebetrieb.pdf)
+# Welcome to the RemoteShack wiki of HB9F
+
+
